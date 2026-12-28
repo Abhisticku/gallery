@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' version '8.5.2' }
+android {
+  namespace 'my.gallery'
+  compileSdk 34
+  defaultConfig { applicationId 'my.gallery'; minSdk 23; targetSdk 28; versionCode 3; versionName '3.0' }
+}
